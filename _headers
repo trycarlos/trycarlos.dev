@@ -1,0 +1,29 @@
+/
+  Cache-Control: no-cache
+
+/404.html
+  Cache-Control: no-cache
+
+/index.html
+  Cache-Control: no-cache
+
+/daisy-2ECH2NYW.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/default-V67FHMHF.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/gruvbox-dark-ADFLIZS3.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/gruvbox-light-563CEVC4.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/module-0-WFJDDF6U.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/neobrutalist-A4R2RMT6.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/style-0-TJHKEACT.css
+  Cache-Control: public, max-age=31536000, immutable
